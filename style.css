@@ -1,0 +1,104 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #dbc086;
+}
+header{
+    background-color: #be2b1b;
+    color: #dbc086;
+    text-align: center;
+    padding: 20px;
+}
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("vigan.jpg");
+    background-size: cover;
+    background-position: center 50%;
+    background-repeat: no-repeat;
+    min-height: 100px;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+nav{
+    background-color: #0f0f0c;
+    text-align: center;
+    padding: 10px;
+}
+nav a{
+    color: #dbc086;
+    text-align: center;
+    padding: 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+main{
+    background-color: #e3d2aa;
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 70%;
+    border-radius: 10px;
+    color: #be2b1b;
+}
+button{
+    background-color: #0f0f0c;
+    color: #dbc086;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+footer{
+    background-color: #0f0f0c;
+    color: #dbc086;
+    text-align: center;
+    padding: 10px;
+}
+/* ===== About / Contact card page ===== */
+.header{
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("vigan.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    padding: 80px 20px;
+}
+.nav{
+    background-color: #0f0f0c;
+    text-align: center;
+    padding: 10px;
+}
+.nav a{
+    color: #dbc086;
+    text-decoration: none;
+    padding: 20px;
+    font-size: 16px;
+}
+.nav a:hover{
+    color: white;
+}
+.card{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    background-color: #e3d2aa;
+    color: #be2b1b;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+.photo{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #be2b1b;
+}
+.info h1{
+    margin: 0 0 10px;
+}
+.info p{
+    margin: 5px 0;
+}
